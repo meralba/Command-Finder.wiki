@@ -8,5 +8,3 @@ This project is under GNU GPL v3.
 
 Project's blog: https://commandfinder.wordpress.com/
 
-##1. Objetives.
-The objective of this project is make easier users' first point of  
